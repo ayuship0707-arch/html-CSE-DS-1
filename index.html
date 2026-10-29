@@ -1,1 +1,249 @@
-<index class="html"></index>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova | Explore More</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b0b16;
+            color: white;
+            min-height: 100vh;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+            color: #a78bfa;
+        }
+
+        nav a {
+            color: #ddd;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        nav a:hover {
+            color: #a78bfa;
+        }
+
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px 20px;
+            background:
+                radial-gradient(
+                    circle at 50% 40%,
+                    #382064 0%,
+                    #17132e 35%,
+                    #0b0b16 70%
+                );
+        }
+
+        .tag {
+            border: 1px solid #8b5cf6;
+            color: #c4b5fd;
+            padding: 9px 18px;
+            border-radius: 30px;
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+
+        h1 {
+            font-size: clamp(42px, 7vw, 76px);
+            max-width: 850px;
+            line-height: 1.1;
+            margin-bottom: 25px;
+        }
+
+        h1 span {
+            color: #a78bfa;
+        }
+
+        .hero p {
+            color: #b6b3c8;
+            max-width: 550px;
+            line-height: 1.8;
+            font-size: 17px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background: #8b5cf6;
+            color: white;
+            border: none;
+            padding: 15px 28px;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #a78bfa;
+            transform: translateY(-4px);
+            box-shadow: 0 8px 30px #8b5cf655;
+        }
+
+        .features {
+            padding: 45px 8% 80px;
+        }
+
+        .features h2 {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(
+                auto-fit, minmax(220px, 1fr)
+            );
+            gap: 22px;
+        }
+
+        .card {
+            background: #151522;
+            border: 1px solid #29263c;
+            border-radius: 18px;
+            padding: 28px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: #8b5cf6;
+            background: #1c1930;
+        }
+
+        .card .emoji {
+            font-size: 35px;
+            margin-bottom: 18px;
+        }
+
+        .card h3 {
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #aaa7bd;
+            line-height: 1.7;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #88849e;
+            border-top: 1px solid #252235;
+        }
+
+        @media (max-width: 500px) {
+            nav {
+                padding: 20px;
+            }
+
+            nav a {
+                margin-left: 10px;
+                font-size: 13px;
+            }
+
+            .features {
+                padding: 35px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">NOVA ✦</div>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#features">Explore</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="tag">✦ YOUR NEXT BIG IDEA STARTS HERE</div>
+
+        <h1>
+            Dream bigger.<br>
+            <span>Create the future.</span>
+        </h1>
+
+        <p>
+            A little curiosity can take you anywhere.
+            Discover new ideas, explore your creativity,
+            and turn your imagination into something real.
+        </p>
+
+        <button class="btn" onclick="explore()">
+            Start Exploring ↗
+        </button>
+    </section>
+
+    <section class="features" id="features">
+        <h2>Explore Your Potential</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="emoji">🚀</div>
+                <h3>Big Ideas</h3>
+                <p>Think beyond limits and turn your
+                wildest ideas into exciting projects.</p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🎨</div>
+                <h3>Creativity</h3>
+                <p>Experiment, design, and create
+                something that feels uniquely yours.</p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">⚡</div>
+                <h3>Take Action</h3>
+                <p>Start small, keep learning, and make
+                progress one step at a time.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        Made with ✦ and imagination | © 2026 NOVA
+    </footer>
+
+    <script>
+        function explore() {
+            document.getElementById("features")
+                .scrollIntoView({ behavior: "smooth" });
+        }
+    </script>
+
+</body>
+</html>
