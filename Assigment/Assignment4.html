@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Student Registration</title>
+    <style>
+        h1, footer { text-align: center; }
+        textarea { max-width: 95%; }
+    </style>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <hr>
+    <form method="dialog">
+        <p><label>Full Name: <input type="text" name="fullname" placeholder="Enter your full name" required></label></p>
+        <p><label>Email: <input type="email" name="email" placeholder="Enter valid email address" required></label></p>
+        <p><label>Password: <input type="password" name="password" placeholder="Enter password" required></label></p>
+
+        <p>Gender:
+            <label><input type="radio" name="gender" value="Male"> Male</label>
+            <label><input type="radio" name="gender" value="Female"> Female</label>
+            <label><input type="radio" name="gender" value="Other"> Other</label>
+        </p>
+
+        <p><label>Course:
+            <select name="course" required>
+                <option value="">-- Select Course --</option>
+                <option>B.Tech</option>
+                <option>BCA</option>
+                <option>BBA</option>
+            </select>
+        </label></p>
+
+        <p><label>Contact No: <input type="tel" name="phone" placeholder="Enter phone number"></label></p>
+        <p><label>Address:<br>
+            <textarea name="address" rows="4" cols="40" placeholder="Enter your address"></textarea>
+        </label></p>
+
+        <button type="submit">Register</button>
+        <button type="reset">Clear</button>
+    </form>
+    <hr>
+    <footer><p>&copy; 2025 Student Registration Portal</p></footer>
+</body>
+</html>
