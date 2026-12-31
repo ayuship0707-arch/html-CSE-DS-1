@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ShopEasy</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f5f7fa; margin: 16px; }
+        header { background: #222; color: white; padding: 14px; text-align: center; font-size: 30px; }
+        .card {
+            max-width: 400px;
+            margin: 20px auto;
+            padding: 12px;
+            background: white;
+            border-radius: 6px;
+        }
+        .picture { background: #eee; }
+        .shirt {
+            width: 62%;
+            height: 200px;
+            margin: auto;
+            background: #086942;
+            clip-path: polygon(12% 0, 88% 0, 100% 10%, 89% 32%, 81% 29%,
+                               81% 100%, 19% 100%, 19% 29%, 11% 32%, 0 10%);
+        }
+        h3, p { margin: 10px 0; }
+        p { color: #666; font-size: 14px; }
+        strong { color: seagreen; }
+        del { color: #999; margin-left: 10px; }
+        button {
+            width: 100%;
+            background: #0067c5;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            padding: 12px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <header>ShopEasy</header>
+    <div class="card">
+        <!-- CSS draws the shirt so no image file is needed. -->
+        <div class="picture">
+            <div class="shirt" role="img" aria-label="Green T-shirt"></div>
+        </div>
+        <h3>Classic Cotton T-Shirt</h3>
+        <p>Soft, breathable cotton. Regular fit. Available in multiple colors.</p>
+        <p><strong>₹799</strong> <del>₹1,199</del></p>
+        <button type="button">Add to Cart</button>
+    </div>
+</body>
+</html>
