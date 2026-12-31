@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hotel Room Booking</title>
+    <style>
+        body { text-align: center; }
+        input[type="number"] { width: 60px; }
+        textarea { max-width: 95%; }
+    </style>
+</head>
+<body>
+    <h1>Hotel Room Booking Form</h1>
+    <form method="dialog">
+        <p><label>Full Name: <input type="text" name="fullname" required></label></p>
+        <p><label>Email: <input type="email" name="email" required></label></p>
+        <p><label>Phone: <input type="tel" name="phone" required></label></p>
+        <p><label>Check-in Date: <input type="date" name="checkin" required></label></p>
+        <p><label>Check-out Date: <input type="date" name="checkout" required></label></p>
+        <p><label>Room Type:
+            <select name="room">
+                <option>Single Room</option>
+                <option>Double Room</option>
+                <option>Deluxe Room</option>
+            </select>
+        </label></p>
+        <p><label>Number of Guests: <input type="number" name="guests" min="1" required></label></p>
+        <p><label>Special Requests:<br>
+            <textarea name="requests" rows="4" cols="40"></textarea>
+        </label></p>
+        <button type="submit">Book Now</button>
+        <button type="reset">Reset Form</button>
+    </form>
+</body>
+</html>
